@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated notebook outputs
+sea_qpd_comparison.png
+qpd_demo.png
+per_query_accuracy.png
+threshold_sensitivity.png
+
+# Local environment and editor files
+.env
+.vscode/
+.idea/
